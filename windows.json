@@ -1,4 +1,4 @@
 {
-  "release": "{\"version\":\"0.1.1\",\"url\":\"https://github.com/devgiro/homebrew-nexo/releases/download/v0.1.1/Nexo-Setup-0.1.1.exe\",\"size\":119230693,\"sha512\":\"be105eeae608f61f72e9526b58657977e2f121202aadc39ca01e934933ded5b926ef48ed980f3db47aac2801266b8731183d38ea86452756f375dbd1e873580b\"}",
-  "signature": "6Pjc1xrNKQxXZp/lpEsWHBPrqTQmgawAVSbMfrk8bhWfV7GsGReLlip9uCzfWxBLcCUAqGPwPMLJB9mAZiv0Bw=="
+  "release": "{\"version\":\"0.1.2\",\"url\":\"https://github.com/devgiro/homebrew-nexo/releases/download/v0.1.2/Nexo-Setup-0.1.2.exe\",\"size\":119233764,\"sha512\":\"552f9633d85e1f049ce481a20e67d8b96c3828b9d5afdb1d135ed567e013d169b126020b25a1d6641a89dc606304e7a89878cb0188d251d1688bdacc9cd77dbb\"}",
+  "signature": "3jYhAFRgiTi/GSEGSd85E5Pl9mT+iWTUGXe17bdFjNo1YmexCnbQaHjqaPU67kzI/YKJjSq+PquwK1ygrkX7Cg=="
 }
