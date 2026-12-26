@@ -1,9 +1,9 @@
 cask "nexo" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.1"
-  sha256 arm:   "dd129f2c8ded8ce9912cfe585980ada2a457a57183af4ced102a9537bb0d6590",
-         intel: "a109e27e92f043364600af7cde1b97bee58070b5181823a5b6b8865858512263"
+  version "0.1.2"
+  sha256 arm:   "03c87e7fd0f88a5bef2099b281b6f182ce18c45f861224c8edeb427f2f3a52bc",
+         intel: "a7a70b6b5e440b2ebae463e8ebd0f43c2a3eacad0a8b95b62f61cd32b544f022"
 
   url "https://github.com/devgiro/homebrew-nexo/releases/download/v#{version}/Nexo-#{version}-#{arch}.zip"
   name "Nexo"
